@@ -1,0 +1,10 @@
+# Secrets
+pipeline/appstore.env
+*.env
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
